@@ -1,9 +1,18 @@
-# Native MIR commands
+# Command-Line Utilities
 
-These commands use the MIRNext C++ library for IR, serialization and execution.
-They build by default; `MIRNEXT_BUILD_UTILITIES=OFF` omits them.
-All diagnostics go to stderr and
-return a nonzero exit status. Binary stdin/stdout also work on Windows.
+These command-line utilities build by default (`MIRNEXT_BUILD_UTILITIES=ON`) and link directly against `MIRNext::MIRNext` for serialization, linking, interpretation, and JIT execution. All diagnostics are written to `stderr` with a non-zero exit code; binary `stdin`/`stdout` streams are supported on Unix and Windows.
+
+---
+
+## Commands Overview
+
+| Command | Input / Output | Purpose |
+| --- | --- | --- |
+| `m2b` | `stdin` (`.mir`) → `stdout` (`.bmir`) | Assemble portable MIR text into compressed binary MIR |
+| `b2m` | `stdin` (`.bmir`) → `stdout` (`.mir`) | Disassemble binary MIR into canonical MIR text |
+| `b2cpp` | `stdin` (`.bmir`) → `stdout` (`.inc`) | Validate and emit an `inline constexpr std::uint8_t` C++ byte array |
+| `mir-bin-run` | `<file.bmir> <argv0> [args...]` | Load, link, and execute a binary MIR program's `main` function |
+| `mir-embedded-run` | `[args...]` | Optional target built when `-DMIRNEXT_EMBEDDED_HEADER=...` is set |
 
 ```sh
 build/m2b < program.mir > program.bmir
@@ -12,54 +21,51 @@ build/b2cpp < program.bmir > program.inc
 build/mir-bin-run program.bmir program arg1 arg2
 ```
 
-`mir-bin-run` keeps the original binfmt-style argument layout: its first
-argument is the binary path; the second becomes the MIR program's `argv[0]`.
-The program receives the remaining arguments and the host environment.
-There must be exactly one `main` definition, with an integer result and one of
-`()`, `(argc, argv)` or `(argc, argv, envp)`. Use `i32`/`i64` for `argc` and
-`p`/`i64`/`u64` for the pointer parameters. The result becomes the process exit
-status. Existing OS exit-status width rules apply.
+---
 
-`MIRNEXT_MODE` selects `interp`, `gen`, `lazy` (the default), or `bbv`. Unknown modes
-return a diagnostic. Interpretation publishes native entries for callbacks.
-JIT modes use the native C++ O2 pipeline; lazy and BBV retain owning entries and
-compile reached functions/blocks through the same execution services.
+## Running Binary Programs (`mir-bin-run`)
 
-Unresolved functions load from system libraries or `MIRNEXT_LIBS`. Entries in
-`MIRNEXT_LIBS` can be full paths, filenames, or bare library names. Bare names use
-the platform prefix/suffix, for example `libexample.dylib` on macOS,
-`libexample.so` on Linux, and `example.dll` on Windows. `MIRNEXT_LIB_DIRS` supplies
-search directories before the system loader search; `LD_LIBRARY_PATH` entries
-are also considered. Lists use `:` on Unix and `;` on Windows. Libraries stay
-open until the execution session and its generated code have been destroyed.
+`mir-bin-run` preserves binfmt-style argument forwarding:
+1. The first argument is the path to the `.bmir` file.
+2. The second argument becomes `argv[0]` inside the MIR program.
+3. Remaining arguments and the host environment (`envp`) are forwarded to `main`.
 
-The runner derives a host function's MIR signature from its typed import or
-direct call prototypes. Conflicting prototypes are rejected before execution.
-An address-only, untyped import has no host type contract and returns a
-diagnostic. Applications needing arbitrary host bindings use
-`ExecutionOptions::link.resolve` with explicit `ExternalSymbol` function/data
-contracts. Import kind and ABI are not guessed from a host symbol's name.
+The loaded program must define exactly one `main` function returning an integer exit code with one of the signatures `()`, `(argc, argv)`, or `(argc, argv, envp)` (`i32`/`i64` for `argc`; `p`/`i64`/`u64` for `argv` and `envp`).
 
-The format commands retain the existing MIR protocol. Text normalizes signed
-integer spellings; binary preserves operand modes and exact bits. Unrepresentable
-text payloads return diagnostics. Input streams are buffered and limited to
-256 MiB before parsing; format-layer token/instruction/resource limits also
-apply. `b2cpp` validates and reencodes its input before writing an `inline constexpr std::uint8_t`
-array, using bounded output buffers and no shared temporary file.
+### Environment Variables
 
-## Embed a program
+| Variable | Values / Format | Description |
+| --- | --- | --- |
+| `MIRNEXT_MODE` | `lazy` (default), `gen`, `interp`, `bbv` | Selects lazy JIT, eager JIT, interpreter, or basic-block versioning. Unknown values fail with a diagnostic. JIT modes optimize at `O2`; `interp` publishes native callback entries automatically. |
+| `MIRNEXT_LIBS` | `:`-separated on Unix, `;`-separated on Windows | Additional dynamic libraries searched for unresolved imports (accepts full paths, filenames, or bare names expanded to `lib<name>.dylib`, `lib<name>.so`, or `<name>.dll`). |
+| `MIRNEXT_LIB_DIRS` | `:`-separated on Unix, `;`-separated on Windows | Directories searched before system library paths (`LD_LIBRARY_PATH` is also consulted). Loaded libraries stay open until the `ExecutionSession` and generated code are destroyed. |
 
-Generate `program.inc` with `b2cpp`, then configure its absolute path:
+### Host Import Resolution Rules
+
+`mir-bin-run` derives each external host function's signature from its typed MIR import or direct call prototype:
+- Conflicting prototypes across modules are rejected before execution.
+- Untyped, address-only imports carry no ABI contract and fail with a diagnostic. Embedders needing custom host function or data bindings should use `ExecutionOptions::link.resolve` in C++ (see [docs/execution-and-linking.md](../docs/execution-and-linking.md)).
+
+---
+
+## Format Rules and Resource Limits
+
+- **Text vs Binary:** `m2b` / `b2m` retain the MIR wire protocol. Text normalizes signed integer spellings and rejects unrepresentable NaN payloads; binary preserves exact operand modes and bit patterns (see [docs/serialization.md](../docs/serialization.md)).
+- **Bounded Streams:** Input streams are buffered and capped at **256 MiB** prior to format-level token, string, and instruction limits. `b2cpp` validates and re-encodes its input in memory without creating shared temporary files.
+
+---
+
+## Building a Self-Contained Embedded Runner (`mir-embedded-run`)
+
+Generate a header with `b2cpp` and pass its absolute path via `MIRNEXT_EMBEDDED_HEADER`:
 
 ```sh
-cmake -S . -B build-embedded -DBUILD_TESTING=OFF \
+cmake -S . -B build-embedded \
+  -DBUILD_TESTING=OFF \
   -DMIRNEXT_BUILD_EXAMPLES=OFF \
-  -DMIRNEXT_EMBEDDED_HEADER=/absolute/path/program.inc
+  -DMIRNEXT_EMBEDDED_HEADER=/absolute/path/to/program.inc
 cmake --build build-embedded --target mir-embedded-run --parallel 2
 MIRNEXT_MODE=lazy build-embedded/mir-embedded-run arg1 arg2
 ```
 
-The embedded runner's own path is `argv[0]`. The selected binary remains in its
-read-only array; decoding, execution and code ownership use the same C++ services
-as `mir-bin-run`. Tests generate an array during the build, compile that actual
-array and execute it in all four modes.
+Unlike `mir-bin-run`, `mir-embedded-run` uses its own executable path as `argv[0]` and forwards all command-line arguments directly to the embedded `main`.
