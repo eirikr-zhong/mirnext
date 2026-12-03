@@ -10,15 +10,11 @@
 
 Built for language VMs, query engines, and embeddable runtimes that need fast compilation and native code generation without LLVM's footprint, MIRNext compiles cleanly with `-fno-exceptions` and `-fno-rtti` and surfaces all errors through `Result<T>`.
 
-```mermaid
-flowchart LR
-  Source["MIRBuilder / .mir · .bmir"] --> IR["ir::Program"]
-  IR --> Opt["Transforms (O0–O3 · Internal SSA · SLP)"]
-  Opt --> Session["ExecutionSession"]
-  IR --> Session
-  Session --> Interp["Interpreter"]
-  Session --> JIT["Eager / Lazy / BBV JIT"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/pipeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/pipeline-light.svg">
+  <img alt="MIRNext compilation and execution pipeline" src="docs/assets/pipeline-light.svg" width="900">
+</picture>
 
 ## Highlights
 
