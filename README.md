@@ -8,7 +8,7 @@
 
 **MIRNext** is a zero-dependency, embeddable C++20 compiler backend combining a typed register IR, an internal-SSA optimizer, a budgeted interpreter, and a lightweight native JIT for **x86_64** and **AArch64**.
 
-Built for language VMs, query engines, and embeddable runtimes that need fast compilation and native code generation without LLVM's footprint, MIRNext compiles cleanly with `-fno-exceptions` and `-fno-rtti` and surfaces all errors through `Result<T>`.
+Built for language VMs, query engines, and embeddable runtimes that need fast compilation and native code generation without LLVM's footprint.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/pipeline-dark.svg">
@@ -18,10 +18,10 @@ Built for language VMs, query engines, and embeddable runtimes that need fast co
 
 ## Highlights
 
-- **Zero dependencies & zero C++ runtime overhead:** Single CMake target (`MIRNext::MIRNext`) in pure C++20; builds cleanly without exceptions or RTTI (`-fno-exceptions -fno-rtti` on GCC/Clang, `/EHs-c- /GR-` on MSVC).
 - **Explicit LLVM-style `MIRBuilder` & typed register IR:** Supports scalars, pointers, aggregate ABI blocks, 128-bit vectors, multiple return values, variadics, scoped dynamic stack allocations, module globals, cross-module linking, and portable `.mir` text / `.bmir` binary serialization.
 - **Middle-end optimizer (`O0`–`O3`):** Inlining, internal SSA construction/destruction, GVN, copy propagation, dead store and dead code elimination, LICM, target-aware combines, revision-cached analyses, stage observers, and custom `FunctionPass` / `ModulePass` pipelines.
-- **Unified `ExecutionSession` with four execution engines:** Run modules via an interpreter (with instruction and call-depth budgets), eager JIT, lazy JIT, demand-driven basic-block versioning (BBV), or per-function mixed engines with C/C++ host bindings and W^X `CodeMemoryProvider` control.
+- **Unified `ExecutionSession` with four execution engines:** Run modules via an interpreter (with instruction and call-depth budgets), eager JIT, lazy JIT, demand-driven basic-block versioning (BBV), or per-function mixed engines with C/C++ host bindings.
+- **Native code generation:** Instruction selection, copy coalescing, live-range register allocation, spill/edge rewriting, frame layout, machine encoding, relocations, and W^X `CodeMemoryProvider` management.
 - **Portable `SIMD128` & opt-in SLP vectorization:** Implements all 236 WebAssembly Core 2.0 `SIMD128` operations (`i8x16`/`u8x16` through `i64x2`/`u64x2`, `f32x4`, `f64x2`) lowered directly to x86_64 SSE2 and AArch64 NEON, plus opt-in basic-block SLP auto-vectorization (`options.vectorization.slp = true`).
 
 ## Supported platforms
