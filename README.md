@@ -142,28 +142,12 @@ For multi-configuration generators such as Visual Studio, append `--config Relea
 
 </details>
 
-## Documentation
+## Documentation and examples
 
-| Guide | Description |
-| --- | --- |
-| [Documentation Index](docs/README.md) | Overview and reading guide |
-| [IR, Error Handling, and `MIRBuilder`](docs/ir-and-builder.md) | `Result<T>`, `OptionalRef<T>`, `Program` lifetimes, types, control flow, memory, calls, and IR editing |
-| [Execution, Host Bindings, and Code Memory](docs/execution-and-linking.md) | `ExecutionSession`, interpreter/eager/lazy/BBV/mixed modes, C/C++ imports, callbacks, and `CodeMemoryProvider` |
-| [Text and Binary Serialization](docs/serialization.md) | `.mir` text and `.bmir` binary codecs, resource limits, and C++ array embedding |
-| [Optimization, Custom Passes, and SIMD128](docs/optimization-and-simd.md) | `O0`–`O3` passes, custom `PassManager` usage, `SIMD128` operations, and SLP vectorization |
-| [Architecture and Machine Pipeline](docs/architecture.md) | Module layers, header invariants, target ABIs, and `MachineCompilation` stages |
-| [Command-Line Utilities](tools/README.md) | `m2b`, `b2m`, `b2cpp`, `mir-bin-run`, and `mir-embedded-run` usage |
-| [Benchmarks](benchmarks/README.md) | Microbenchmark targets, smoke runner, and Clang reference comparisons |
-
-## Examples
-
-| Area | Examples |
-| --- | --- |
-| **Execution & Host Interop** | [native-interpreter.cpp](examples/native-interpreter.cpp), [interpreted-callback.cpp](examples/interpreted-callback.cpp), [native-session.cpp](examples/native-session.cpp), [mixed-engines.cpp](examples/mixed-engines.cpp), [execution-values.cpp](examples/execution-values.cpp) |
-| **IR, Calls, Data & Scopes** | [native-calls.cpp](examples/native-calls.cpp), [native-variables.cpp](examples/native-variables.cpp), [native-expressions.cpp](examples/native-expressions.cpp), [native-cross-module.cpp](examples/native-cross-module.cpp), [native-stack-scope.cpp](examples/native-stack-scope.cpp) |
-| **Passes, SSA & Analyses** | [native-simplify.cpp](examples/native-simplify.cpp), [native-inline.cpp](examples/native-inline.cpp), [native-analysis.cpp](examples/native-analysis.cpp), [native-ssa.cpp](examples/native-ssa.cpp), [native-address.cpp](examples/native-address.cpp), [native-cloning.cpp](examples/native-cloning.cpp), [native-gvn.cpp](examples/native-gvn.cpp) |
-| **SIMD128 & Vectorization** | [native-simd.cpp](examples/native-simd.cpp), [native-vectorization.cpp](examples/native-vectorization.cpp) |
-| **CodeGen, BBV & Code Memory** | [native-machine-ir.cpp](examples/native-machine-ir.cpp), [native-compile.cpp](examples/native-compile.cpp), [native-bbv.cpp](examples/native-bbv.cpp), [bbv-session.cpp](examples/bbv-session.cpp), [custom-code-memory.cpp](examples/custom-code-memory.cpp) |
+- **[Documentation](docs/README.md)** — Embedder guides covering IR & `MIRBuilder`, `ExecutionSession`, serialization, optimization/SIMD128, and architecture.
+- **[Examples](examples/README.md)** — Runnable C++20 examples for execution modes, host interop, IR construction, custom passes, SIMD128, and BBV.
+- **[Command-Line Utilities](tools/README.md)** — `m2b`, `b2m`, `b2cpp`, `mir-bin-run`, and `mir-embedded-run`.
+- **[Benchmarks](benchmarks/README.md)** — C++ microbenchmarks, smoke runner, and Clang reference comparisons.
 
 ## Relationship to upstream MIR
 
