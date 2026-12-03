@@ -35,4 +35,4 @@ python3 benchmarks/Run.py --build build-bench
 
 ## Clang Reference Comparison
 
-`benchmarks/ClangCompilation.py` measures fresh `clang -O3` compilation times and verifies output equivalence against the C++ reference kernels in `JITExecutionReference.cpp`. Reference snapshots for Apple Silicon (`arm64-macos`) are archived under `benchmarks/results/`.
+`benchmarks/ClangCompilation.py` measures fresh `clang -O3` compilation times and verifies output equivalence against the C++ reference kernels in `JITExecutionReference.cpp` (writing reports to the directory passed via `--output-dir`).
