@@ -121,23 +121,6 @@ ctest --test-dir build --output-on-failure --parallel 4
 
 For multi-configuration generators such as Visual Studio, append `--config Release` to `cmake --build` and `-C Release` to `ctest`.
 
-<details>
-<summary>CMake build options</summary>
-
-| CMake option | Default | Purpose |
-| --- | --- | --- |
-| `BUILD_SHARED_LIBS` | `OFF` | Build a shared library instead of a static library |
-| `BUILD_TESTING` | `ON` | Build and register C++ and script tests |
-| `MIRNEXT_BUILD_EXAMPLES` | `ON` | Build API examples under `examples/` |
-| `MIRNEXT_BUILD_UTILITIES` | `ON` | Build `m2b`, `b2m`, `b2cpp`, and `mir-bin-run` |
-| `MIRNEXT_BUILD_SCRIPT_TESTS` | `ON` | Register Python integration and architecture checks |
-| `MIRNEXT_BUILD_BENCHMARKS` | `OFF` | Build C++ microbenchmarks under `benchmarks/` |
-| `MIRNEXT_ENABLE_ASAN` | `OFF` | Compile and link with AddressSanitizer (GCC/Clang) |
-| `MIRNEXT_ENABLE_NATIVE_EVIDENCE` | `OFF` | Build source-stamped platform acceptance audits |
-| `MIRNEXT_EMBEDDED_HEADER` | `""` | Path to a `b2cpp` header to build `mir-embedded-run` |
-
-</details>
-
 ## Documentation and examples
 
 - **[Documentation](docs/README.md)** — Embedder guides covering IR & `MIRBuilder`, `ExecutionSession`, serialization, optimization/SIMD128, and architecture.
