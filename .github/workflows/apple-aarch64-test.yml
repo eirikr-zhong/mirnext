@@ -1,6 +1,21 @@
 name: MIRNext Apple aarch64 test
 
-on: [push, workflow_dispatch]
+on:
+  push:
+    paths:
+      - 'CMakeLists.txt'
+      - '**/CMakeLists.txt'
+      - '**.cmake'
+      - '**.h'
+      - '**.hpp'
+      - '**.cpp'
+      - '**.cc'
+      - '**.def'
+      - '**.py'
+      - '**.mir'
+      - '**.tsv'
+      - '.github/workflows/apple-aarch64-test.yml'
+  workflow_dispatch:
 
 jobs:
   test:
