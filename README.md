@@ -8,7 +8,7 @@
 
 **MIRNext** is a zero-dependency, embeddable C++20 compiler backend combining a typed register IR, an internal-SSA optimizer, a budgeted interpreter, and a lightweight native JIT for **x86_64** and **AArch64**.
 
-Built for language VMs, query engines, and embeddable runtimes that need fast compilation and native code generation without LLVM's footprint.
+Built for language VMs, query engines, and embeddable runtimes that need fast compilation and native code generation with a compact footprint.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/pipeline-dark.svg">
@@ -18,7 +18,7 @@ Built for language VMs, query engines, and embeddable runtimes that need fast co
 
 ## Highlights
 
-- **Explicit LLVM-style `MIRBuilder` & typed register IR:** Supports scalars, pointers, aggregate ABI blocks, 128-bit vectors, multiple return values, variadics, scoped dynamic stack allocations, module globals, cross-module linking, and portable `.mir` text / `.bmir` binary serialization.
+- **Explicit `MIRBuilder` & typed register IR:** Supports scalars, pointers, aggregate ABI blocks, 128-bit vectors, multiple return values, variadics, scoped dynamic stack allocations, module globals, cross-module linking, and portable `.mir` text / `.bmir` binary serialization.
 - **Middle-end optimizer (`O0`–`O3`):** Inlining, internal SSA construction/destruction, GVN, copy propagation, dead store and dead code elimination, LICM, target-aware combines, revision-cached analyses, stage observers, and custom `FunctionPass` / `ModulePass` pipelines.
 - **Unified `ExecutionSession` with four execution engines:** Run modules via an interpreter (with instruction and call-depth budgets), eager JIT, lazy JIT, demand-driven basic-block versioning (BBV), or per-function mixed engines with C/C++ host bindings.
 - **Native code generation:** Instruction selection, copy coalescing, live-range register allocation, spill/edge rewriting, frame layout, machine encoding, relocations, and W^X `CodeMemoryProvider` management.
