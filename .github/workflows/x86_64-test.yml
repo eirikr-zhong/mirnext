@@ -1,6 +1,21 @@
 name: MIRNext x86_64 Linux macOS Windows test
 
-on: [push, workflow_dispatch]
+on:
+  push:
+    paths:
+      - 'CMakeLists.txt'
+      - '**/CMakeLists.txt'
+      - '**.cmake'
+      - '**.h'
+      - '**.hpp'
+      - '**.cpp'
+      - '**.cc'
+      - '**.def'
+      - '**.py'
+      - '**.mir'
+      - '**.tsv'
+      - '.github/workflows/x86_64-test.yml'
+  workflow_dispatch:
 
 jobs:
   test:

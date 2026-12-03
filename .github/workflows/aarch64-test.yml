@@ -1,6 +1,21 @@
 name: MIRNext aarch64 Linux test
 
-on: [push, workflow_dispatch]
+on:
+  push:
+    paths:
+      - 'CMakeLists.txt'
+      - '**/CMakeLists.txt'
+      - '**.cmake'
+      - '**.h'
+      - '**.hpp'
+      - '**.cpp'
+      - '**.cc'
+      - '**.def'
+      - '**.py'
+      - '**.mir'
+      - '**.tsv'
+      - '.github/workflows/aarch64-test.yml'
+  workflow_dispatch:
 
 jobs:
   aarch64_job:
