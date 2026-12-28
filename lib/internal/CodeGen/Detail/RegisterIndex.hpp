@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Local analysis indices, never register identities. */
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 #pragma once
 #include "mirnext/CodeGen/MachineIR.hpp"
 namespace mirnext::codegen::detail {

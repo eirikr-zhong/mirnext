@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Platform runtime acceptance tests. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "NativeHost.hpp"
 #ifdef MIRNEXT_TEST_IDENTITY_HEADER
 #include MIRNEXT_TEST_IDENTITY_HEADER

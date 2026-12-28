@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Block compilation on the shared loaded image. */
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 namespace mirnext::execution::detail {
 Result<void> LoadedProgram::prepare_block_versioning () {
   // All functions and stable block gates exist before resolving any code/data

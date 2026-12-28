@@ -2,7 +2,7 @@
 #pragma once
 #include "mirnext/CodeGen/MachineIR.hpp"
 #include "mirnext/CodeGen/BlockVersioning.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/IR/Access.hpp"
 namespace mirnext::codegen::detail {
 class MachineAccess {
  public:

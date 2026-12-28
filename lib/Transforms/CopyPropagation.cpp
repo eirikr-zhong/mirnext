@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Derived from MIR copy_prop and transform_mul_div. */
-#include "mirnext/Transforms/AnalysisAccess.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/CheckedSSA.hpp"
+#include "internal/Transforms/AnalysisAccess.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/CheckedSSA.hpp"
 #include "mirnext/Transforms/CopyPropagation.hpp"
 #include "mirnext/Transforms/GVN.hpp"
 #include "mirnext/Analysis/FunctionGraph.hpp"

@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. */
-#include "mirnext/Analysis/Editing.hpp"
+#include "internal/Analysis/Editing.hpp"
 #include "mirnext/Transforms/PassManager.hpp"
 
 namespace mirnext::transforms {

@@ -1,5 +1,5 @@
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/CheckedSSA.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/CheckedSSA.hpp"
 /* Licensed under the MIT License. Isolated checked SSA memory edit timings and ordinary
  * allocations. */
 #include "mirnext/Transforms/SSA.hpp"

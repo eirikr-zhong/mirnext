@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. One function registry, symbol image and load pipeline. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 #include "mirnext/CodeGen/BlockEntry.hpp"
 #include <algorithm>
 namespace mirnext::execution::detail {

@@ -1,8 +1,8 @@
 /* Licensed under the MIT License. Allocation-free operand occurrence traversal. */
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 #pragma once
 #include "mirnext/CodeGen/MachineIR.hpp"
-#include "mirnext/CodeGen/Detail/NativeVector.hpp"
+#include "internal/CodeGen/Detail/NativeVector.hpp"
 namespace mirnext::codegen::detail {
 inline bool is_call (MachineOpcode code) {
   auto op = std::get_if<ir::Opcode> (&code);

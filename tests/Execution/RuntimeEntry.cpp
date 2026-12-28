@@ -2,7 +2,7 @@
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
 #include "mirnext/CodeGen/RuntimeEntry.hpp"
-#include "mirnext/CodeGen/Detail/X86RuntimeEntry.hpp"
+#include "internal/CodeGen/Detail/X86RuntimeEntry.hpp"
 #include "mirnext/Execution/CodeMemory.hpp"
 #include <array>
 #include <cfenv>

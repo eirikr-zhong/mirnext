@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Shared SSA access for vector transformations. */
 #pragma once
-#include "mirnext/IR/CheckedSSA.hpp"
-#include "mirnext/IR/Vector.hpp"
+#include "internal/IR/CheckedSSA.hpp"
+#include "internal/IR/Vector.hpp"
 #include "mirnext/Analysis/FunctionGraph.hpp"
 namespace mirnext::transforms::detail {
 inline ir::SSAValue *vector_input (const ir::SSAForm &form, const ir::Instruction &i, std::size_t p,

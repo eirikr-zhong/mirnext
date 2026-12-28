@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Preserve MIR's simplify traversal and rewrite precedence. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Transforms/Simplify.hpp"
 #include <algorithm>
 #include <bit>

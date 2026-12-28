@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Unified engines and typed native ABI calls. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
 #include "NativeTarget.hpp"

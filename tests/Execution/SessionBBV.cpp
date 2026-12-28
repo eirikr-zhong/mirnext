@@ -3,7 +3,7 @@
 #include <doctest/doctest.h>
 #include "mirnext/Execution/Session.hpp"
 #include "mirnext/Execution/Invocation.hpp"
-#include "mirnext/Execution/detail/NativeBoundary.hpp"
+#include "internal/Execution/detail/NativeBoundary.hpp"
 #include "../IR/Calls.hpp"
 #include "../IR/Variables.hpp"
 #include <bit>

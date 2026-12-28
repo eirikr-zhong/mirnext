@@ -1,13 +1,13 @@
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/PostState.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/PostState.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
+#include "internal/IR/Access.hpp"
 /* Post-allocation MIR algorithms, Copyright (C) 2018-2024 Vladimir Makarov.
    Licensed under the MIT License. Transform block-owned machine instructions. */
 #include "mirnext/CodeGen/PostAllocation.hpp"
-#include "mirnext/CodeGen/Detail/InstructionPatterns.hpp"
-#include "mirnext/CodeGen/Detail/RegisterEffects.hpp"
+#include "internal/CodeGen/Detail/InstructionPatterns.hpp"
+#include "internal/CodeGen/Detail/RegisterEffects.hpp"
 #include <algorithm>
 namespace mirnext::codegen {
 std::string_view stage_name (MachinePostStage stage) {

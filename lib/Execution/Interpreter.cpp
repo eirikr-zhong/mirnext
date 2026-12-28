@@ -1,7 +1,7 @@
-#include "mirnext/IR/Vector.hpp"
+#include "internal/IR/Vector.hpp"
 /* Licensed under the MIT License. Owning interpreter preparation and dispatch. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 #include <algorithm>
 namespace mirnext::execution {
 namespace {

@@ -2,7 +2,7 @@
 #pragma once
 #include "mirnext/IR/IR.hpp"
 #include "mirnext/IR/Builder.hpp"
-#include "mirnext/IR/ConstructionState.hpp"
+#include "internal/IR/ConstructionState.hpp"
 #include "mirnext/IR/SSARewriter.hpp"
 
 namespace mirnext::ir {

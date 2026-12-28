@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Typed frame storage and memory operations. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 #include <bit>
 namespace mirnext::execution::detail {
 namespace {

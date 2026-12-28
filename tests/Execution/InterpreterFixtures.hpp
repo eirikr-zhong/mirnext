@@ -1,8 +1,8 @@
 /* Licensed under the MIT License. Executable public scalar-opcode fixtures. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #pragma once
-#include "mirnext/IR/Vector.hpp"
+#include "internal/IR/Vector.hpp"
 #include <doctest/doctest.h>
 #include "mirnext/IR/IR.hpp"
 #include <bit>

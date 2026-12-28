@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Shared symbol and data image for execution engines. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/Execution/detail/ProgramImage.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/Execution/detail/ProgramImage.hpp"
 #include <algorithm>
 #include <bit>
 #include <cstring>

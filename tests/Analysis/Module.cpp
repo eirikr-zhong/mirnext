@@ -1,8 +1,8 @@
 /* Licensed under the MIT License. Native module analysis and pass lifecycles. */
-#include "mirnext/IR/Construction.hpp"
-#include "mirnext/Analysis/Access.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/CheckedSSA.hpp"
+#include "internal/IR/Construction.hpp"
+#include "internal/Analysis/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/CheckedSSA.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
 #include "mirnext/Analysis/ControlFlow.hpp"

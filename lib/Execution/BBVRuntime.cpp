@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Native lazy block publication. */
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/Execution/detail/BBVRuntime.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/Execution/detail/BBVRuntime.hpp"
 #include "mirnext/CodeGen/BlockEntry.hpp"
 #include "mirnext/Execution/Invocation.hpp"
 namespace mirnext::execution::detail {

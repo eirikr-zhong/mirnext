@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Rewindable interpreter stack and ABI va lists. */
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 #include "mirnext/Execution/Builtins.hpp"
 #include <algorithm>
 #include <new>

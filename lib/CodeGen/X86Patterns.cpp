@@ -1,10 +1,10 @@
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 /* Rules derived from MIR, Copyright (C) 2018-2024 Vladimir Makarov.
    Licensed under the MIT License. Symbol addresses remain unresolved. */
-#include "mirnext/CodeGen/Detail/X86Patterns.hpp"
-#include "mirnext/CodeGen/Detail/X86Encoding.hpp"
-#include "mirnext/CodeGen/Detail/Vector.hpp"
-#include "mirnext/CodeGen/Detail/NativeVector.hpp"
+#include "internal/CodeGen/Detail/X86Patterns.hpp"
+#include "internal/CodeGen/Detail/X86Encoding.hpp"
+#include "internal/CodeGen/Detail/Vector.hpp"
+#include "internal/CodeGen/Detail/NativeVector.hpp"
 #include <array>
 #include <bit>
 #include <climits>

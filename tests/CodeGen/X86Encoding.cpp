@@ -1,11 +1,11 @@
 /* Licensed under the MIT License. x86 fields, owned artifacts and native bytes. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
-#include "mirnext/CodeGen/Detail/X86Encoding.hpp"
-#include "mirnext/CodeGen/Detail/CompiledFunction.hpp"
+#include "internal/CodeGen/Detail/X86Encoding.hpp"
+#include "internal/CodeGen/Detail/CompiledFunction.hpp"
 #include "mirnext/CodeGen/Compilation.hpp"
 #include "mirnext/Execution/CodeMemory.hpp"
 #include "mirnext/Serialization/Format.hpp"

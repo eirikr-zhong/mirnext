@@ -1,8 +1,8 @@
 /* Licensed under the MIT License. Derived from MIR gvn; canonical IR is the only body. */
-#include "mirnext/Transforms/AnalysisAccess.hpp"
-#include "mirnext/Analysis/Access.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/CheckedSSA.hpp"
+#include "internal/Transforms/AnalysisAccess.hpp"
+#include "internal/Analysis/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/CheckedSSA.hpp"
 #include "mirnext/Transforms/GVN.hpp"
 #include "mirnext/Transforms/IntegerFolding.hpp"
 #include "mirnext/Analysis/FunctionGraph.hpp"

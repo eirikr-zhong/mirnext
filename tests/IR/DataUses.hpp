@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Check derived uses against authoritative initializers. */
-#include "mirnext/IR/Access.hpp"
+#include "internal/IR/Access.hpp"
 #pragma once
 #include <doctest/doctest.h>
 #include "mirnext/IR/IR.hpp"

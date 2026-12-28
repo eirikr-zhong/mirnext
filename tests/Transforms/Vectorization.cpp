@@ -2,7 +2,7 @@
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #define DOCTEST_CONFIG_IMPLEMENT_WITH_MAIN
 #include <doctest/doctest.h>
-#include "mirnext/Transforms/Testing.hpp"
+#include "internal/Transforms/Testing.hpp"
 #include "mirnext/Transforms/Vectorization.hpp"
 #include "mirnext/Transforms/Simplify.hpp"
 #include "mirnext/Transforms/PrepareCFG.hpp"

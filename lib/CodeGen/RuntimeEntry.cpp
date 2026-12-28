@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Native lazy entry dispatch and AArch64 emission. */
 #include "mirnext/CodeGen/RuntimeEntry.hpp"
 #include "mirnext/CodeGen/BlockEntry.hpp"
-#include "mirnext/CodeGen/Detail/X86RuntimeEntry.hpp"
+#include "internal/CodeGen/Detail/X86RuntimeEntry.hpp"
 namespace mirnext::codegen {
 namespace {
 struct Code {

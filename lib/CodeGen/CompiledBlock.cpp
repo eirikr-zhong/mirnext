@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Checked, repeatable BBV relocation. */
-#include "mirnext/CodeGen/Detail/CompiledBlock.hpp"
-#include "mirnext/CodeGen/Detail/AArch64Patterns.hpp"
+#include "internal/CodeGen/Detail/CompiledBlock.hpp"
+#include "internal/CodeGen/Detail/AArch64Patterns.hpp"
 #include <algorithm>
 #include <bit>
 namespace mirnext::codegen {

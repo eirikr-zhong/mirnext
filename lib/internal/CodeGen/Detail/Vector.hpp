@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Portable SIMD preparation and shape selection. */
 #pragma once
 #include <map>
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 #include "mirnext/CodeGen/MachineIR.hpp"
 namespace mirnext::codegen::detail {
 inline unsigned vector_shape (ir::Type type) {

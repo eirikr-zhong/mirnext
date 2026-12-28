@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Thread-local checked native checkpoints. */
-#include "mirnext/Execution/detail/Recovery.hpp"
-#include "mirnext/Execution/detail/NativeBoundary.hpp"
+#include "internal/Execution/detail/Recovery.hpp"
+#include "internal/Execution/detail/NativeBoundary.hpp"
 #include <cstring>
 namespace mirnext::execution::detail {
 namespace {

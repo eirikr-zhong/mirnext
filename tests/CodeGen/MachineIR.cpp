@@ -1,10 +1,10 @@
 /* Licensed under the MIT License. Native machine ownership and preparation. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Access.hpp"
 #include "mirnext/CodeGen/Editor.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/CodeGen/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #define DOCTEST_CONFIG_IMPLEMENT_WITH_MAIN
 #include <doctest/doctest.h>

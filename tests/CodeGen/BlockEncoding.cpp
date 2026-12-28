@@ -1,11 +1,11 @@
 /* Licensed under the MIT License. Owning BBV encoding and relocation. */
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
 #include "mirnext/CodeGen/CompiledBlock.hpp"
 #include "mirnext/CodeGen/BlockVersioning.hpp"
-#include "mirnext/CodeGen/Detail/CompiledBlock.hpp"
-#include "mirnext/CodeGen/Detail/CompiledFunction.hpp"
+#include "internal/CodeGen/Detail/CompiledBlock.hpp"
+#include "internal/CodeGen/Detail/CompiledFunction.hpp"
 #include "mirnext/Execution/CodeMemory.hpp"
 #include "mirnext/Serialization/Format.hpp"
 #include "mirnext/Transforms/Optimization.hpp"

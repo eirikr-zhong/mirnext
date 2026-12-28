@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Checked byte and address fixups. */
-#include "mirnext/CodeGen/Detail/CompiledFunction.hpp"
+#include "internal/CodeGen/Detail/CompiledFunction.hpp"
 #include <algorithm>
 #include <bit>
 namespace mirnext::codegen {

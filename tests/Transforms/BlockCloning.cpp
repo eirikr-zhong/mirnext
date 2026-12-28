@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Basic block cloning tests. */
-#include "mirnext/Analysis/Access.hpp"
-#include "mirnext/Transforms/Testing.hpp"
+#include "internal/Analysis/Access.hpp"
+#include "internal/Transforms/Testing.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #define DOCTEST_CONFIG_IMPLEMENT_WITH_MAIN
 #include <doctest/doctest.h>

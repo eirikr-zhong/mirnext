@@ -1,6 +1,6 @@
 /* Rules derived from MIR, Copyright (C) 2018-2024 Vladimir Makarov. MIT License. */
 #include "mirnext/CodeGen/CompiledFunction.hpp"
-#include "mirnext/CodeGen/Detail/X86Encoding.hpp"
+#include "internal/CodeGen/Detail/X86Encoding.hpp"
 #include <array>
 #include <climits>
 namespace mirnext::codegen {

@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Private SSA def-use maintenance. */
 #pragma once
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/IR/SSA.hpp"
 namespace mirnext::ir {
 class SSAUpdater {

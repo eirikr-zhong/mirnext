@@ -1,8 +1,8 @@
 /* Licensed under the MIT License. Native ABI entries dispatch into owned C++ IR. */
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 #include "mirnext/Execution/Builtins.hpp"
 #include <algorithm>
 namespace mirnext::execution {

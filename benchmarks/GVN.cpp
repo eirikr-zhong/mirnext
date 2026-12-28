@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Isolated GVN timings and checked output fingerprints. */
-#include "mirnext/Transforms/Testing.hpp"
+#include "internal/Transforms/Testing.hpp"
 #include "mirnext/Transforms/GVN.hpp"
 #include "mirnext/Transforms/Simplify.hpp"
 #include "mirnext/Transforms/PrepareCFG.hpp"

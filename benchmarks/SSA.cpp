@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. SSA timings are informational, not test thresholds. */
-#include "mirnext/Transforms/Testing.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/Transforms/Testing.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Transforms/SSA.hpp"
 #include "mirnext/Transforms/Address.hpp"
 #include "mirnext/Analysis/FunctionGraph.hpp"

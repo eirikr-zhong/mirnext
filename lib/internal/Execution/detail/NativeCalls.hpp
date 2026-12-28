@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Typed native ABI adapters on the owning IR. */
 #pragma once
 #include "mirnext/Execution/Options.hpp"
-#include "mirnext/Execution/detail/Hardware.hpp"
+#include "internal/Execution/detail/Hardware.hpp"
 namespace mirnext::execution::detail {
 class NativeRecovery;
 // Signature-dependent adapters own their generated code, never the called code.

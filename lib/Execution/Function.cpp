@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Checked calls owned by the loaded program. */
 #include "mirnext/Execution/Function.hpp"
 #include "mirnext/Execution/Invocation.hpp"
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 namespace mirnext::execution {
 namespace {
 Error invalid (std::string message) { return {ErrorCode::InvalidArgument, std::move (message)}; }

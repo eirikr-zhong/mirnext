@@ -1,9 +1,9 @@
 /* Licensed under the MIT License. Checked machine edits with one error boundary. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Access.hpp"
 #include "mirnext/CodeGen/Editor.hpp"
-#include "mirnext/CodeGen/EditState.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/EditState.hpp"
+#include "internal/CodeGen/Checked.hpp"
 namespace mirnext::codegen {
 namespace detail {
 Result<void> machine_handle_status (const MachineBatch *batch, const void *value,

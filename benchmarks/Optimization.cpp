@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Complete owning-pipeline costs and allocations. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Transforms/Optimization.hpp"
 #include <algorithm>
 #include <chrono>

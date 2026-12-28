@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Allocation timing excludes IR and analyses. */
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
 #include "mirnext/CodeGen/RegisterAllocation.hpp"
 #include <algorithm>
 #include <chrono>

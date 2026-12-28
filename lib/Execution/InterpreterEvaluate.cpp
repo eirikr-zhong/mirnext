@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Canonical IR evaluation. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 #include "mirnext/Execution/Builtins.hpp"
 #include <bit>
 namespace mirnext::execution::detail {

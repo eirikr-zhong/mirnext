@@ -1,9 +1,9 @@
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/IR/Access.hpp"
 /* MIR encoding rules, Copyright (C) 2018-2024 Vladimir Makarov. MIT License. */
-#include "mirnext/CodeGen/Detail/X86Encoding.hpp"
-#include "mirnext/CodeGen/Detail/CompiledFunction.hpp"
-#include "mirnext/CodeGen/Detail/CompiledBlock.hpp"
+#include "internal/CodeGen/Detail/X86Encoding.hpp"
+#include "internal/CodeGen/Detail/CompiledFunction.hpp"
+#include "internal/CodeGen/Detail/CompiledBlock.hpp"
 #include <algorithm>
 #include <bit>
 #include <climits>

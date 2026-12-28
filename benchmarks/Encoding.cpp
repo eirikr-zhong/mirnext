@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Checked encoding timing excludes prior phases. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
 #include "mirnext/CodeGen/CompiledFunction.hpp"
 #include <algorithm>
 #include <chrono>

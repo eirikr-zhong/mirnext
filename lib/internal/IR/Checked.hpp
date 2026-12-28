@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Private checked mutation primitives. */
 #pragma once
 #include "mirnext/IR/IR.hpp"
-#include "mirnext/IR/ConstructionState.hpp"
+#include "internal/IR/ConstructionState.hpp"
 namespace mirnext::ir {
 Result<MaterializationStats> materialize_stack_scopes (Function &);
 

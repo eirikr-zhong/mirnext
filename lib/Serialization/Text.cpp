@@ -1,5 +1,5 @@
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 /* Licensed under the MIT License. Grammar derived from MIR,
    Copyright 2018-2024 Vladimir Makarov. No engine objects or parser callbacks. */
 #include "mirnext/Serialization/Format.hpp"

@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Bit-preserving vector canonicalization on SSA. */
 #include "mirnext/Transforms/Vectorization.hpp"
-#include "mirnext/Transforms/VectorUtilities.hpp"
+#include "internal/Transforms/VectorUtilities.hpp"
 #include <algorithm>
 namespace mirnext::transforms {
 namespace {

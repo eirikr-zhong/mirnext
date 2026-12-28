@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Explicit construction preserves existing MIR semantics. */
 #include "mirnext/IR/Builder.hpp"
 #include "mirnext/IR/SSARewriter.hpp"
-#include "mirnext/IR/Construction.hpp"
+#include "internal/IR/Construction.hpp"
 #include "mirnext/Serialization/Format.hpp"
 #include "mirnext/Transforms/Optimization.hpp"
 #include "mirnext/Transforms/Simplify.hpp"

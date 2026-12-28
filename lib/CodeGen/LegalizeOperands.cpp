@@ -1,12 +1,12 @@
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
 /* Rules derived from MIR, Copyright (C) 2020-2024 Vladimir Makarov.
    Licensed under the MIT License. Ordered reloads over owning machine IR. */
 #include "mirnext/CodeGen/Lowering.hpp"
-#include "mirnext/CodeGen/Detail/AArch64Patterns.hpp"
-#include "mirnext/CodeGen/Detail/X86Patterns.hpp"
-#include "mirnext/CodeGen/Detail/Vector.hpp"
+#include "internal/CodeGen/Detail/AArch64Patterns.hpp"
+#include "internal/CodeGen/Detail/X86Patterns.hpp"
+#include "internal/CodeGen/Detail/Vector.hpp"
 #include <algorithm>
 #include <array>
 

@@ -2,7 +2,7 @@
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
 #include "mirnext/Execution/Session.hpp"
-#include "mirnext/IR/Vector.hpp"
+#include "internal/IR/Vector.hpp"
 #include "mirnext/Serialization/Format.hpp"
 #include <array>
 #include <bit>

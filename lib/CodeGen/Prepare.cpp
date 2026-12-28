@@ -1,11 +1,11 @@
-#include "mirnext/IR/Vector.hpp"
+#include "internal/IR/Vector.hpp"
 /* Licensed under the MIT License. Direct canonical IR to owning machine IR. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
+#include "internal/IR/Access.hpp"
 #include "mirnext/CodeGen/MachineIR.hpp"
-#include "mirnext/CodeGen/Detail/Vector.hpp"
+#include "internal/CodeGen/Detail/Vector.hpp"
 #include <algorithm>
 #include <unordered_map>
 #include <unordered_set>

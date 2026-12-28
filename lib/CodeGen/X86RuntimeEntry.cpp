@@ -3,7 +3,7 @@
 #include "mirnext/CodeGen/BlockEntry.hpp"
 #include "mirnext/CodeGen/InvocationEntry.hpp"
 #include "mirnext/CodeGen/NativeBoundary.hpp"
-#include "mirnext/CodeGen/Detail/X86RuntimeEntry.hpp"
+#include "internal/CodeGen/Detail/X86RuntimeEntry.hpp"
 #include <algorithm>
 namespace mirnext::codegen {
 namespace detail {

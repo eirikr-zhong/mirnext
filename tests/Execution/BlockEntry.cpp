@@ -1,11 +1,11 @@
 /* Licensed under the MIT License. Live block state across native cold entries. */
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
 #include "mirnext/CodeGen/BlockEntry.hpp"
 #include "mirnext/CodeGen/BlockVersioning.hpp"
 #include "mirnext/CodeGen/CompiledBlock.hpp"
-#include "mirnext/CodeGen/Detail/X86RuntimeEntry.hpp"
+#include "internal/CodeGen/Detail/X86RuntimeEntry.hpp"
 #include "mirnext/Execution/CodeMemory.hpp"
 #include "mirnext/Serialization/Format.hpp"
 #include <array>

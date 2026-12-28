@@ -1,5 +1,5 @@
 /* MIR frame rules, Copyright (C) 2018-2024 Vladimir Makarov. MIT License. */
-#include "mirnext/CodeGen/Detail/X86Frame.hpp"
+#include "internal/CodeGen/Detail/X86Frame.hpp"
 #include <array>
 #include <climits>
 namespace mirnext::codegen::detail {

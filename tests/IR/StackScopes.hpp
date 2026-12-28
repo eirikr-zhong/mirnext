@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Shared native and independent execution fixtures. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #pragma once
 #include <doctest/doctest.h>
 #include "mirnext/IR/IR.hpp"

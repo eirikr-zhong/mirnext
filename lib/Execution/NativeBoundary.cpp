@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Immutable native gates and owned descriptors. */
-#include "mirnext/Execution/detail/NativeBoundary.hpp"
+#include "internal/Execution/detail/NativeBoundary.hpp"
 namespace mirnext::execution::detail {
 Result<NativeBoundary> NativeBoundary::create (std::shared_ptr<CodeMemoryProvider> provider) {
   auto target = target::TargetMachine::native ();

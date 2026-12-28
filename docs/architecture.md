@@ -37,7 +37,7 @@ flowchart LR
 `tests/Architecture.py` enforces strict structural rules across the repository during CTest:
 
 1. **C++20 Extensions Only:** Source and header files use `.cpp`, `.hpp`, and `.def` exclusively (no legacy `.c` or `.h` files).
-2. **Self-Contained Public Headers:** Installed headers under `include/mirnext/` never include private headers under `lib/mirnext/`.
+2. **Self-Contained Public Headers:** Installed headers under `include/mirnext/` never include private headers under `lib/internal/`.
 3. **Value & Reference Ownership:**
    - Public owning factories return value objects (`Result<Program>`, `Result<ExecutionSession>`, `Result<CompiledFunction>`), never `Result<std::unique_ptr<T>>`.
    - Public fallible lookups return `Result<T&>`, never `Result<T*>`.

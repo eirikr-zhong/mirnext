@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. AArch64 invocation checkpoints. */
 #include "mirnext/CodeGen/InvocationEntry.hpp"
-#include "mirnext/CodeGen/Detail/X86RuntimeEntry.hpp"
+#include "internal/CodeGen/Detail/X86RuntimeEntry.hpp"
 namespace mirnext::codegen {
 namespace {
 struct Code {

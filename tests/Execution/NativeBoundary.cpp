@@ -1,13 +1,13 @@
 /* Licensed under the MIT License. Raw ABI entries with nested recovery. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
-#include "mirnext/Execution/detail/NativeBoundary.hpp"
-#include "mirnext/Execution/detail/BBVRuntime.hpp"
-#include "mirnext/Execution/detail/NativeCalls.hpp"
+#include "internal/Execution/detail/NativeBoundary.hpp"
+#include "internal/Execution/detail/BBVRuntime.hpp"
+#include "internal/Execution/detail/NativeCalls.hpp"
 #include "mirnext/Execution/Builtins.hpp"
-#include "mirnext/CodeGen/Detail/X86RuntimeEntry.hpp"
+#include "internal/CodeGen/Detail/X86RuntimeEntry.hpp"
 #include "mirnext/Serialization/Format.hpp"
 #include "mirnext/Transforms/Optimization.hpp"
 #include "../IR/Calls.hpp"

@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Owning target lowering dispatch. */
-#include "mirnext/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Stages.hpp"
 #include "mirnext/CodeGen/Lowering.hpp"
-#include "mirnext/CodeGen/Detail/TargetLowering.hpp"
+#include "internal/CodeGen/Detail/TargetLowering.hpp"
 namespace mirnext::codegen {
 Result<void> machinize (MachineFunction &f) {
   switch (f.target ().architecture ()) {

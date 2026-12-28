@@ -1,10 +1,10 @@
 /* Licensed under the MIT License. Checked mixed scalar/block native calls. */
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
-#include "mirnext/Execution/detail/NativeCalls.hpp"
-#include "mirnext/Execution/detail/Recovery.hpp"
-#include "mirnext/Execution/detail/Values.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
+#include "internal/Execution/detail/NativeCalls.hpp"
+#include "internal/Execution/detail/Recovery.hpp"
+#include "internal/Execution/detail/Values.hpp"
 #include "mirnext/Execution/Builtins.hpp"
 #include <algorithm>
 namespace mirnext::execution::detail {
