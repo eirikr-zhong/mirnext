@@ -1,12 +1,12 @@
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Checked.hpp"
+#include "internal/IR/Access.hpp"
 /* MIR frame rules, Copyright (C) 2020-2024 Vladimir Makarov. MIT License. */
 #include "mirnext/CodeGen/Frame.hpp"
-#include "mirnext/CodeGen/SpillEmitter.hpp"
-#include "mirnext/CodeGen/Detail/X86Frame.hpp"
-#include "mirnext/CodeGen/Detail/InstructionPatterns.hpp"
+#include "internal/CodeGen/SpillEmitter.hpp"
+#include "internal/CodeGen/Detail/X86Frame.hpp"
+#include "internal/CodeGen/Detail/InstructionPatterns.hpp"
 #include <algorithm>
 #include <climits>
 namespace mirnext::codegen {

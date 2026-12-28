@@ -4,7 +4,7 @@
 #include <doctest/doctest.h>
 #include "mirnext/Execution/Session.hpp"
 #include "mirnext/Serialization/Format.hpp"
-#include "mirnext/CodeGen/Detail/NativeVector.hpp"
+#include "internal/CodeGen/Detail/NativeVector.hpp"
 #include <algorithm>
 #include <array>
 #include <bit>

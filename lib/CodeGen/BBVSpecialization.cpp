@@ -1,5 +1,5 @@
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 /* BBV property propagation derived from MIR. Licensed under the MIT License. */
 #include "mirnext/CodeGen/BlockVersioning.hpp"
 #include <algorithm>

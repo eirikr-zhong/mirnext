@@ -1,5 +1,5 @@
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 /* Licensed under the MIT License.
    Inlining derived from MIR, Copyright 2018-2024 Vladimir Makarov. */
 #include "mirnext/Transforms/Inline.hpp"

@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Derived from MIR, Copyright 2018-2024 Vladimir Makarov. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/CheckedSSA.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/CheckedSSA.hpp"
 #include "mirnext/Transforms/Address.hpp"
 #include "mirnext/Analysis/FunctionGraph.hpp"
 #include <algorithm>

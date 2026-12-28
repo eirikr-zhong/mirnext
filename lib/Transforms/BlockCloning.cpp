@@ -1,6 +1,6 @@
-#include "mirnext/Analysis/Access.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/Analysis/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 /* Licensed under the MIT License. Derived from MIR clone_bbs, Copyright 2018-2024 Vladimir Makarov.
  */
 #include "mirnext/Transforms/BlockCloning.hpp"

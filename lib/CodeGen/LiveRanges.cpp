@@ -1,10 +1,10 @@
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/IR/Access.hpp"
 /* Live-range construction derived from MIR, Copyright (C) 2018-2024 Vladimir Makarov.
    Licensed under the MIT License. No transported instruction or CFG body. */
 #include "mirnext/CodeGen/RegisterAllocation.hpp"
-#include "mirnext/CodeGen/Detail/RegisterIndex.hpp"
-#include "mirnext/CodeGen/Detail/RegisterEffects.hpp"
+#include "internal/CodeGen/Detail/RegisterIndex.hpp"
+#include "internal/CodeGen/Detail/RegisterEffects.hpp"
 #include <algorithm>
 #include <climits>
 #include <numeric>

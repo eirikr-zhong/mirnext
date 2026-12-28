@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Diagnostic output is distinct from MIR text serialization. */
-#include "mirnext/IR/Access.hpp"
+#include "internal/IR/Access.hpp"
 #include "mirnext/IR/IR.hpp"
 #include "mirnext/IR/SSA.hpp"
 #include <bit>

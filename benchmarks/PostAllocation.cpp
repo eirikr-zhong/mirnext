@@ -1,8 +1,8 @@
 /* Licensed under the MIT License. Post-allocation timing excludes prior stages. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
 #include "mirnext/CodeGen/PostAllocation.hpp"
 #include <algorithm>
 #include <chrono>

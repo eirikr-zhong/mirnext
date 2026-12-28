@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Owning signature-independent native entries. */
 #pragma once
 #include "mirnext/CodeGen/NativeBoundary.hpp"
-#include "mirnext/Execution/detail/Recovery.hpp"
+#include "internal/Execution/detail/Recovery.hpp"
 namespace mirnext::execution::detail {
 struct NativeBoundaryTarget {
   std::uintptr_t address;

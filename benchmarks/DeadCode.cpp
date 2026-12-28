@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Isolated SSA DCE timings and fingerprints. */
-#include "mirnext/Transforms/Testing.hpp"
+#include "internal/Transforms/Testing.hpp"
 #include "mirnext/Transforms/DeadCode.hpp"
 #include "mirnext/Transforms/PrepareCFG.hpp"
 #include "mirnext/Transforms/SSA.hpp"

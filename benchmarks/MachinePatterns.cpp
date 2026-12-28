@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Target matching excludes IR construction. */
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
 #include "mirnext/CodeGen/Lowering.hpp"
 #include <algorithm>
 #include <array>

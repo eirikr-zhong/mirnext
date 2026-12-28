@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Checked scalar value access. */
-#include "mirnext/Execution/detail/Values.hpp"
+#include "internal/Execution/detail/Values.hpp"
 namespace mirnext::execution {
 namespace {
 Error invalid () { return {ErrorCode::InvalidArgument, "execution scalar type/storage mismatch"}; }

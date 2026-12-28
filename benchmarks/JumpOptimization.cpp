@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Isolated jump cleanup timings and ordinary allocations. */
-#include "mirnext/Transforms/Testing.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/Transforms/Testing.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Transforms/JumpOptimization.hpp"
 #include "mirnext/Analysis/FunctionGraph.hpp"
 #include <algorithm>

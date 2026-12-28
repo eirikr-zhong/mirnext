@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. MIR traversal, dominance, liveness and natural loops. */
-#include "mirnext/Analysis/Access.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/Analysis/Access.hpp"
+#include "internal/IR/Access.hpp"
 #include "mirnext/Analysis/FunctionGraph.hpp"
 #include <algorithm>
 #include <numeric>

@@ -1,12 +1,12 @@
 /* Licensed under the MIT License. Owning BBV compilation and publication. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
-#include "mirnext/Execution/detail/BBVRuntime.hpp"
+#include "internal/Execution/detail/BBVRuntime.hpp"
 #include "mirnext/Execution/Invocation.hpp"
 #include "mirnext/Execution/Builtins.hpp"
-#include "mirnext/Execution/detail/NativeCalls.hpp"
+#include "internal/Execution/detail/NativeCalls.hpp"
 #include "mirnext/Serialization/Format.hpp"
 #include "mirnext/Transforms/Optimization.hpp"
 #include <array>

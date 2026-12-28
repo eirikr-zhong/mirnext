@@ -1,5 +1,5 @@
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/IR/Access.hpp"
 /* BBV preparation derived from MIR. Licensed under the MIT License. */
 #include "mirnext/CodeGen/BlockVersioning.hpp"
 #include <sstream>

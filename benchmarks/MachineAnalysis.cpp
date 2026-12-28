@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Sparse death metadata in native machine liveness. */
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
 #include "mirnext/CodeGen/Analysis.hpp"
 #include <algorithm>
 #include <chrono>

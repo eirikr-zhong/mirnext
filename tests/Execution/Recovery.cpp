@@ -1,10 +1,10 @@
 /* Licensed under the MIT License. Actual native invocation failure recovery. */
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
-#include "mirnext/CodeGen/Detail/X86RuntimeEntry.hpp"
-#include "mirnext/Execution/detail/Recovery.hpp"
-#include "mirnext/Execution/detail/BBVRuntime.hpp"
-#include "mirnext/Execution/detail/NativeCalls.hpp"
+#include "internal/CodeGen/Detail/X86RuntimeEntry.hpp"
+#include "internal/Execution/detail/Recovery.hpp"
+#include "internal/Execution/detail/BBVRuntime.hpp"
+#include "internal/Execution/detail/NativeCalls.hpp"
 #include "mirnext/Execution/Builtins.hpp"
 #include "mirnext/Serialization/Format.hpp"
 #include "mirnext/Transforms/Optimization.hpp"

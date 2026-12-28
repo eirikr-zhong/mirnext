@@ -1,6 +1,6 @@
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 /* MIR spill generation, Copyright (C) 2018-2024 Vladimir Makarov. MIT License. */
-#include "mirnext/CodeGen/SpillEmitter.hpp"
+#include "internal/CodeGen/SpillEmitter.hpp"
 #include "mirnext/Target/X86ABI.hpp"
 #include <array>
 #include <climits>

@@ -1,9 +1,9 @@
-#include "mirnext/IR/Vector.hpp"
+#include "internal/IR/Vector.hpp"
 /* Licensed under the MIT License. Thin handles over the canonical IR builder. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
-#include "mirnext/IR/Construction.hpp"
-#include "mirnext/IR/CheckedSSA.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
+#include "internal/IR/Construction.hpp"
+#include "internal/IR/CheckedSSA.hpp"
 #include <algorithm>
 #include <array>
 

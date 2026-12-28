@@ -1,8 +1,8 @@
 /* Licensed under the MIT License. One owning loaded program for all execution services. */
 #pragma once
-#include "mirnext/Execution/detail/Interpreter.hpp"
-#include "mirnext/Execution/detail/BBVRuntime.hpp"
-#include "mirnext/Execution/detail/NativeBoundary.hpp"
+#include "internal/Execution/detail/Interpreter.hpp"
+#include "internal/Execution/detail/BBVRuntime.hpp"
+#include "internal/Execution/detail/NativeBoundary.hpp"
 #include "mirnext/Execution/Engine.hpp"
 namespace mirnext::execution::detail {
 struct LoadedProgram : ProgramImage {

@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Costs follow NEON and SSE2 lowering sequences. */
 #include "mirnext/Target/VectorCost.hpp"
-#include "mirnext/IR/Vector.hpp"
+#include "internal/IR/Vector.hpp"
 namespace mirnext::target {
 Result<VectorCostModel> VectorCostModel::get (Architecture architecture) {
   auto rules = AddressingRules::get (architecture);

@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Data-heavy CFG and simplify costs. */
-#include "mirnext/Analysis/Access.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/Analysis/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Analysis/ControlFlow.hpp"
 #include "mirnext/Transforms/Simplify.hpp"
 #include "mirnext/Serialization/Format.hpp"

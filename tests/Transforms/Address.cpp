@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Address lowering uses only the native object model. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/Transforms/Testing.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/Transforms/Testing.hpp"
+#include "internal/IR/Checked.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #define DOCTEST_CONFIG_IMPLEMENT_WITH_MAIN
 #include <doctest/doctest.h>

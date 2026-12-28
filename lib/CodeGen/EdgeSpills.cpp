@@ -1,11 +1,11 @@
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
+#include "internal/IR/Access.hpp"
 /* MIR edge placement, Copyright (C) 2018-2024 Vladimir Makarov. MIT License.
    Instructions remain owned by their machine blocks throughout all edits. */
 #include "mirnext/CodeGen/EdgeSpills.hpp"
-#include "mirnext/CodeGen/SpillEmitter.hpp"
+#include "internal/CodeGen/SpillEmitter.hpp"
 #include <algorithm>
 #include <map>
 #include <set>

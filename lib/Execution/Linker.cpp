@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Native program API on shared loaded C++ state. */
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 namespace mirnext::execution {
 namespace {
 Error invalid (std::string message) { return {ErrorCode::InvalidOperand, std::move (message)}; }

@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Precompiled x86 encoding declarations. */
 #pragma once
-#include "mirnext/CodeGen/Detail/X86Patterns.hpp"
-#include "mirnext/CodeGen/Detail/Encoding.hpp"
+#include "internal/CodeGen/Detail/X86Patterns.hpp"
+#include "internal/CodeGen/Detail/Encoding.hpp"
 #include "mirnext/Target/X86ABI.hpp"
 namespace mirnext::codegen {
 enum class X86EncodingKind {

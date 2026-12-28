@@ -1,11 +1,11 @@
 /* Licensed under the MIT License. Private vector instructions participate in machine analyses. */
-#include "mirnext/CodeGen/Detail/NativeVector.hpp"
-#include "mirnext/CodeGen/Detail/AArch64Patterns.hpp"
-#include "mirnext/CodeGen/Detail/X86Patterns.hpp"
+#include "internal/CodeGen/Detail/NativeVector.hpp"
+#include "internal/CodeGen/Detail/AArch64Patterns.hpp"
+#include "internal/CodeGen/Detail/X86Patterns.hpp"
 #include "mirnext/CodeGen/Analysis.hpp"
-#include "mirnext/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Stages.hpp"
 #include "mirnext/IR/Builder.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Checked.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
 using namespace mirnext;

@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Native fixtures from the original MIR drivers. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #pragma once
 #include "mirnext/Serialization/Format.hpp"
 namespace mirnext::test {

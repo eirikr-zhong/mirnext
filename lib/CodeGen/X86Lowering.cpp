@@ -1,9 +1,9 @@
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
+#include "internal/IR/Access.hpp"
 /* Target rules derived from MIR, Copyright (C) 2018-2024 Vladimir Makarov.
    Licensed under the MIT License. Direct lowering of owning machine IR. */
-#include "mirnext/CodeGen/Detail/TargetLowering.hpp"
+#include "internal/CodeGen/Detail/TargetLowering.hpp"
 #include "mirnext/Target/X86ABI.hpp"
 #include <algorithm>
 #include <limits>

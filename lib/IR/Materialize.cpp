@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Scope state is lowered on control-flow edges. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/IR/IR.hpp"
 #include <algorithm>
 #include <unordered_set>

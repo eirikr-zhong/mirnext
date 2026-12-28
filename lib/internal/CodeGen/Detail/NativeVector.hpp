@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Shared native vector roles and constraints. */
 #pragma once
-#include "mirnext/CodeGen/Detail/Vector.hpp"
+#include "internal/CodeGen/Detail/Vector.hpp"
 namespace mirnext::codegen::detail {
 struct NativeVectorDescriptor {
   MachinePseudoOpcode opcode;

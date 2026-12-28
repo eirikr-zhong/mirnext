@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Private direct pass regression entry. */
 #pragma once
 #include "mirnext/Transforms/PassManager.hpp"
-#include "mirnext/Analysis/Editing.hpp"
+#include "internal/Analysis/Editing.hpp"
 namespace mirnext::transforms::detail {
 inline Result<void> run_pass (const FunctionPassManager &manager, ir::Program &program) {
   return manager.run (program);

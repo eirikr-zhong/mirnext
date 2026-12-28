@@ -1,11 +1,11 @@
 /* Licensed under the MIT License. Target facts and native owning x86 frames. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
-#include "mirnext/CodeGen/Detail/X86Frame.hpp"
+#include "internal/CodeGen/Detail/X86Frame.hpp"
 #include "mirnext/CodeGen/Frame.hpp"
 #include "mirnext/CodeGen/Lowering.hpp"
 #include "mirnext/Serialization/Format.hpp"

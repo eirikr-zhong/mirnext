@@ -1,11 +1,11 @@
 /* Licensed under the MIT License. One symbol image across per-definition engines. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #define DOCTEST_CONFIG_NO_EXCEPTIONS_BUT_WITH_ALL_ASSERTS
 #include <doctest/doctest.h>
 #include "NativeTarget.hpp"
 #include "mirnext/Execution/Invocation.hpp"
-#include "mirnext/Execution/detail/Recovery.hpp"
+#include "internal/Execution/detail/Recovery.hpp"
 #include "../IR/Calls.hpp"
 #include "../IR/Variables.hpp"
 #include <algorithm>

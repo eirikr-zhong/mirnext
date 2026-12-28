@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Timing is informational, never a test threshold. */
-#include "mirnext/Transforms/Testing.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/Transforms/Testing.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Analysis/ControlFlow.hpp"
 #include "mirnext/Analysis/FunctionGraph.hpp"
 #include "mirnext/Serialization/Format.hpp"

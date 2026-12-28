@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Original MIR jump traversal on the canonical IR. */
-#include "mirnext/Analysis/Access.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/Analysis/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Transforms/JumpOptimization.hpp"
 #include "mirnext/Analysis/FunctionGraph.hpp"
 #include <algorithm>

@@ -1,4 +1,4 @@
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 /* Licensed under the MIT License. MIR traversal and loop-tree algorithms.
    Reference algorithms Copyright (C) 2018-2024 Vladimir Makarov. */
 #include "mirnext/CodeGen/Analysis.hpp"

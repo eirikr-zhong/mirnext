@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. MIR creates target anchors before visiting their layout. */
-#include "mirnext/Analysis/Access.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/Analysis/Access.hpp"
+#include "internal/IR/Access.hpp"
 #include "mirnext/Analysis/ConstructionOrder.hpp"
 namespace mirnext::analysis {
 const unsigned char *ConstructionOrderAnalysis::id () noexcept {

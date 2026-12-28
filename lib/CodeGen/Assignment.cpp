@@ -1,4 +1,4 @@
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 /* Priority assignment derived from MIR, Copyright (C) 2018-2024 Vladimir Makarov.
    Licensed under the MIT License. Consumes owning machine nodes and analyses. */
 #include "mirnext/CodeGen/RegisterAllocation.hpp"

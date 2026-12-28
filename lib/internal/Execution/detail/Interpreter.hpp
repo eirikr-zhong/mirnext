@@ -1,10 +1,10 @@
 /* Licensed under the MIT License. Derived interpreter cache and invocation frames. */
 #pragma once
 #include "mirnext/Execution/Session.hpp"
-#include "mirnext/Execution/detail/ProgramImage.hpp"
-#include "mirnext/Execution/detail/Values.hpp"
-#include "mirnext/Execution/detail/NativeCalls.hpp"
-#include "mirnext/Execution/detail/Hardware.hpp"
+#include "internal/Execution/detail/ProgramImage.hpp"
+#include "internal/Execution/detail/Values.hpp"
+#include "internal/Execution/detail/NativeCalls.hpp"
+#include "internal/Execution/detail/Hardware.hpp"
 #include <array>
 #include <cstring>
 #include <unordered_set>

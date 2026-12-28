@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Runs directly on canonical IR nodes. */
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Transforms/Materialize.hpp"
 namespace mirnext::transforms {
 Result<PassResult> MaterializeStackScopesPass::run (ir::MIRBuilder &edit,

@@ -1,12 +1,12 @@
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
+#include "internal/IR/Access.hpp"
 /* Aggressive coalescing derived from MIR, Copyright (C) 2018-2024 Vladimir Makarov.
    Licensed under the MIT License. Rewrites the sole block-owned instruction body. */
 #include "mirnext/CodeGen/RegisterAllocation.hpp"
-#include "mirnext/CodeGen/Detail/RegisterIndex.hpp"
-#include "mirnext/CodeGen/Detail/RegisterEffects.hpp"
+#include "internal/CodeGen/Detail/RegisterIndex.hpp"
+#include "internal/CodeGen/Detail/RegisterEffects.hpp"
 #include <algorithm>
 #include <numeric>
 

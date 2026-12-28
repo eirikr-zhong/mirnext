@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. First entry versus cached checked native calls. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Execution/Session.hpp"
 #include <algorithm>
 #include <array>

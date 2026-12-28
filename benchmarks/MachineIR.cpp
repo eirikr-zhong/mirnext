@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Preparation includes validation and CFG construction. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/CodeGen/MachineIR.hpp"
 #include <algorithm>
 #include <chrono>

@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Per-compilation state, without a runtime. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/PostState.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/PostState.hpp"
 #include "mirnext/CodeGen/Compilation.hpp"
 #include "mirnext/CodeGen/Lowering.hpp"
 namespace mirnext::codegen {

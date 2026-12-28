@@ -1,8 +1,8 @@
 /* Licensed under the MIT License. Selection dispatch over owning machine IR. */
 #include "mirnext/CodeGen/Lowering.hpp"
-#include "mirnext/CodeGen/Detail/InstructionPatterns.hpp"
-#include "mirnext/CodeGen/Detail/AArch64Patterns.hpp"
-#include "mirnext/CodeGen/Detail/X86Patterns.hpp"
+#include "internal/CodeGen/Detail/InstructionPatterns.hpp"
+#include "internal/CodeGen/Detail/AArch64Patterns.hpp"
+#include "internal/CodeGen/Detail/X86Patterns.hpp"
 
 namespace mirnext::codegen {
 bool detail::instruction_pattern_matches (const target::TargetMachine &target, MachineOpcode code,

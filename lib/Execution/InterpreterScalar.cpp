@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Scalar interpreter arithmetic derived from MIR. */
-#include "mirnext/Execution/detail/Interpreter.hpp"
+#include "internal/Execution/detail/Interpreter.hpp"
 #include "mirnext/Transforms/IntegerFolding.hpp"
 #include <bit>
 #include <cmath>

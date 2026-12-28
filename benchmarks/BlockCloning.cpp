@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Informational timings without performance thresholds. */
-#include "mirnext/Transforms/Testing.hpp"
+#include "internal/Transforms/Testing.hpp"
 #include "mirnext/Transforms/BlockCloning.hpp"
 #include "mirnext/Transforms/PrepareCFG.hpp"
 #include "mirnext/Serialization/Format.hpp"

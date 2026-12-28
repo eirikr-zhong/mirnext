@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Isolated DSE timings with stable SSA fingerprints. */
-#include "mirnext/Transforms/Testing.hpp"
+#include "internal/Transforms/Testing.hpp"
 #include "mirnext/Transforms/GVN.hpp"
 #include "mirnext/Transforms/CopyPropagation.hpp"
 #include "mirnext/Transforms/DeadStores.hpp"

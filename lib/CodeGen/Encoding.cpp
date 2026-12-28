@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Checked native encoding dispatch. */
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Detail/Encoding.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Detail/Encoding.hpp"
 namespace mirnext::codegen {
 Result<CompiledFunction> encode_machine (const MachineFunction &f, const MachineFrameResult &frame,
                                          MachineEncodingOptions options) {

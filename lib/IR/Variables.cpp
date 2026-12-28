@@ -1,5 +1,5 @@
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 /* Licensed under the MIT License. Typed bindings share the module's canonical symbols and storage.
  */
 #include "mirnext/IR/IR.hpp"

@@ -1,15 +1,15 @@
-#include "mirnext/CodeGen/Stages.hpp"
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Stages.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Checked.hpp"
+#include "internal/IR/Access.hpp"
 /* Allocation rewriting derived from MIR, Copyright (C) 2018-2024 Vladimir Makarov.
    Licensed under the MIT License. No instruction/CFG transport projection. */
 #include "mirnext/CodeGen/RegisterRewrite.hpp"
-#include "mirnext/CodeGen/Detail/RegisterEffects.hpp"
-#include "mirnext/CodeGen/Detail/InstructionPatterns.hpp"
-#include "mirnext/CodeGen/SpillEmitter.hpp"
-#include "mirnext/CodeGen/Detail/Vector.hpp"
-#include "mirnext/CodeGen/Detail/NativeVector.hpp"
+#include "internal/CodeGen/Detail/RegisterEffects.hpp"
+#include "internal/CodeGen/Detail/InstructionPatterns.hpp"
+#include "internal/CodeGen/SpillEmitter.hpp"
+#include "internal/CodeGen/Detail/Vector.hpp"
+#include "internal/CodeGen/Detail/NativeVector.hpp"
 #include <algorithm>
 #include <bit>
 #include <climits>

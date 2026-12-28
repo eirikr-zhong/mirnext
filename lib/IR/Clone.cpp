@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Two-pass typed remapping; no runtime objects. */
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/IR/IR.hpp"
 #include <unordered_map>
 

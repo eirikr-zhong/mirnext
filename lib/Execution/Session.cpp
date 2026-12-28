@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Owning execution sessions. */
-#include "mirnext/IR/Checked.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Execution/Session.hpp"
-#include "mirnext/Execution/detail/LoadedProgram.hpp"
+#include "internal/Execution/detail/LoadedProgram.hpp"
 namespace mirnext::execution {
 namespace {
 Error invalid (std::string message) { return {ErrorCode::InvalidArgument, std::move (message)}; }

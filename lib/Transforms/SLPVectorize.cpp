@@ -1,8 +1,8 @@
 /* Licensed under the MIT License. Store-rooted, same-block SIMD128 packing. */
 #include "mirnext/Transforms/Vectorization.hpp"
-#include "mirnext/Transforms/VectorUtilities.hpp"
+#include "internal/Transforms/VectorUtilities.hpp"
 #include "mirnext/Target/VectorCost.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/IR/Access.hpp"
 #include <algorithm>
 #include <bit>
 #include <unordered_set>

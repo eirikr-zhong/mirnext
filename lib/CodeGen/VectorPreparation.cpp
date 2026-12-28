@@ -1,9 +1,9 @@
-#include "mirnext/IR/Vector.hpp"
-#include "mirnext/CodeGen/Detail/Vector.hpp"
+#include "internal/IR/Vector.hpp"
+#include "internal/CodeGen/Detail/Vector.hpp"
 #include <bit>
 /* Licensed under the MIT License. Register-only v128 lowering on SSE2/NEON. */
-#include "mirnext/CodeGen/Detail/NativeVector.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
+#include "internal/CodeGen/Detail/NativeVector.hpp"
+#include "internal/CodeGen/Checked.hpp"
 #include <algorithm>
 #include <array>
 #include <cstring>

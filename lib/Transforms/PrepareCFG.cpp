@@ -1,7 +1,7 @@
 /* Licensed under the MIT License. Stable list edits preserve every surviving identity. */
-#include "mirnext/Analysis/Access.hpp"
-#include "mirnext/IR/Access.hpp"
-#include "mirnext/IR/Checked.hpp"
+#include "internal/Analysis/Access.hpp"
+#include "internal/IR/Access.hpp"
+#include "internal/IR/Checked.hpp"
 #include "mirnext/Transforms/PrepareCFG.hpp"
 #include "mirnext/Analysis/ControlFlow.hpp"
 #include "mirnext/Analysis/ConstructionOrder.hpp"

@@ -1,10 +1,10 @@
 /* Licensed under the MIT License. Machine ownership and checked mutation. */
-#include "mirnext/CodeGen/Access.hpp"
-#include "mirnext/CodeGen/Detail/Vector.hpp"
-#include "mirnext/CodeGen/Detail/NativeVector.hpp"
-#include "mirnext/CodeGen/EditState.hpp"
-#include "mirnext/CodeGen/Checked.hpp"
-#include "mirnext/IR/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
+#include "internal/CodeGen/Detail/Vector.hpp"
+#include "internal/CodeGen/Detail/NativeVector.hpp"
+#include "internal/CodeGen/EditState.hpp"
+#include "internal/CodeGen/Checked.hpp"
+#include "internal/IR/Access.hpp"
 #include "mirnext/CodeGen/MachineIR.hpp"
 #include <algorithm>
 #include <bit>

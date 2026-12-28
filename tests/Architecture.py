@@ -15,7 +15,7 @@ for directory, suffixes in (("include/mirnext", (".hpp", ".def")),
     files += [p for p in (root / directory).rglob("*") if p.is_file() and p.suffix in suffixes]
 for path in files:
     for name in re.findall(r'#\s*include\s*"([^"]+)"', path.read_text(encoding="utf-8")):
-        if name.startswith("mirnext/") or (path.parent == root / "tools" and name in ("Run.hpp", "Streams.hpp")):
+        if name.startswith(("mirnext/", "internal/")) or (path.parent == root / "tools" and name in ("Run.hpp", "Streams.hpp")):
             continue
         raise RuntimeError(f"Project header outside its namespace: {path}: {name}")
 public_headers = sorted((root / "include/mirnext").rglob("*.hpp"))
@@ -32,7 +32,7 @@ for path in public_headers:
         raise RuntimeError(f"Old construction interface in installed headers: {path}")
 for path in (root / "examples").glob("*.cpp"):
     for name in re.findall(r'#\s*include\s*["<]([^">]+)[">]', path.read_text(encoding="utf-8")):
-        if name.startswith("mirnext/") and not (root / "include" / name).is_file():
+        if name.startswith("internal/") or name.startswith("mirnext/") and not (root / "include" / name).is_file():
             raise RuntimeError(f"Example depends on private implementation: {path}: {name}")
     if re.search(r"\*\*\s*\w+", path.read_text(encoding="utf-8")):
         raise RuntimeError(f"Example uses double dereference for object access: {path}")

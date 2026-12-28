@@ -1,5 +1,5 @@
 /* Licensed under the MIT License. Private block artifact construction. */
-#include "mirnext/CodeGen/Access.hpp"
+#include "internal/CodeGen/Access.hpp"
 #pragma once
 #include "mirnext/CodeGen/CompiledBlock.hpp"
 #include "mirnext/CodeGen/BlockVersioning.hpp"

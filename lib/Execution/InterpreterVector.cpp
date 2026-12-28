@@ -1,6 +1,6 @@
 /* Licensed under the MIT License. Portable SIMD128 reference semantics. */
-#include "mirnext/Execution/detail/Interpreter.hpp"
-#include "mirnext/IR/Vector.hpp"
+#include "internal/Execution/detail/Interpreter.hpp"
+#include "internal/IR/Vector.hpp"
 #include <algorithm>
 #include <bit>
 #include <cmath>
